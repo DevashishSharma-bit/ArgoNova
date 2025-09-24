@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="oceanGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0077be" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#005a87" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#003153" stop-opacity="0.9" />
+    </linearGradient>
+    
+    <!-- Wave patterns -->
+    <pattern id="wavePattern" width="200" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0,10 C30,15 70,5 100,10 C130,15 170,5 200,10" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" />
+    </pattern>
+    
+    <!-- Light rays -->
+    <radialGradient id="lightRays" cx="50%" cy="0%" r="100%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Ocean background -->
+  <rect width="800" height="400" fill="url(#oceanGradient)" />
+  
+  <!-- Light rays from surface -->
+  <path d="M0,0 L800,0 L800,400 L0,400 Z" fill="url(#lightRays)" opacity="0.2" />
+  
+  <!-- Wave layers -->
+  <rect y="50" width="800" height="20" fill="url(#wavePattern)" opacity="0.5" />
+  <rect y="100" width="800" height="20" fill="url(#wavePattern)" opacity="0.4" />
+  <rect y="150" width="800" height="20" fill="url(#wavePattern)" opacity="0.3" />
+  <rect y="200" width="800" height="20" fill="url(#wavePattern)" opacity="0.2" />
+  
+  <!-- Floating particles -->
+  <g opacity="0.6">
+    <circle cx="100" cy="80" r="2" fill="#ffffff" />
+    <circle cx="200" cy="150" r="1.5" fill="#ffffff" />
+    <circle cx="300" cy="100" r="1" fill="#ffffff" />
+    <circle cx="400" cy="200" r="2" fill="#ffffff" />
+    <circle cx="500" cy="120" r="1" fill="#ffffff" />
+    <circle cx="600" cy="180" r="1.5" fill="#ffffff" />
+    <circle cx="700" cy="90" r="1" fill="#ffffff" />
+  </g>
+  
+  <!-- Fish silhouettes -->
+  <g opacity="0.7">
+    <path d="M650,250 C670,240 680,260 700,250 L680,270 L700,290 C680,280 670,300 650,290 C660,270 660,270 650,250 Z" fill="#ffffff" opacity="0.5" />
+    <path d="M500,320 C520,310 530,330 550,320 L530,340 L550,360 C530,350 520,370 500,360 C510,340 510,340 500,320 Z" fill="#ffffff" opacity="0.4" />
+    <path d="M200,280 C220,270 230,290 250,280 L230,300 L250,320 C230,310 220,330 200,320 C210,300 210,300 200,280 Z" fill="#ffffff" opacity="0.3" />
+  </g>
+  
+  <!-- Coral reef silhouette -->
+  <path d="M0,400 L0,350 C20,340 30,360 40,350 C50,330 60,350 70,340 C80,360 90,330 100,350 C110,370 120,340 130,350 C140,330 150,360 160,350 C170,340 180,370 190,350 C200,330 210,350 220,340 C230,360 240,350 250,370 L250,400 Z" fill="#003153" opacity="0.8" />
+  
+  <path d="M250,400 L250,360 C270,350 280,370 290,360 C300,340 310,360 320,350 C330,370 340,340 350,360 C360,380 370,350 380,360 C390,340 400,370 410,360 C420,350 430,380 440,360 C450,340 460,360 470,350 C480,370 490,360 500,380 L500,400 Z" fill="#003153" opacity="0.7" />
+  
+  <path d="M500,400 L500,370 C520,360 530,380 540,370 C550,350 560,370 570,360 C580,380 590,350 600,370 C610,390 620,360 630,370 C640,350 650,380 660,370 C670,360 680,390 690,370 C700,350 710,370 720,360 C730,380 740,370 750,390 L800,390 L800,400 Z" fill="#003153" opacity="0.6" />
+</svg>
